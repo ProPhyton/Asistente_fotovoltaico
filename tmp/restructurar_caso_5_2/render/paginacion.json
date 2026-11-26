@@ -1,0 +1,33 @@
+{
+  "paginas": 7,
+  "apartados": [
+    {
+      "titulo": "5.2.1 Definición del caso y tratamiento de los datos",
+      "pagina": 1
+    },
+    {
+      "titulo": "5.2.2 Selección de módulos y dimensionamiento",
+      "pagina": 2
+    },
+    {
+      "titulo": "5.2.3 Selección de inversor y comprobaciones eléctricas",
+      "pagina": 3
+    },
+    {
+      "titulo": "5.2.4 Análisis térmico",
+      "pagina": 4
+    },
+    {
+      "titulo": "5.2.5 Análisis de baterías",
+      "pagina": 5
+    },
+    {
+      "titulo": "5.2.6 Balance económico",
+      "pagina": 6
+    },
+    {
+      "titulo": "5.2.7 Presentación e interpretación de resultados",
+      "pagina": 7
+    }
+  ]
+}

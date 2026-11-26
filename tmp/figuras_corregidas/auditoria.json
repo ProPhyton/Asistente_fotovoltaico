@@ -1,0 +1,47 @@
+[
+  {
+    "figure": "5.1",
+    "pixels": [
+      732,
+      298
+    ],
+    "width_cm": 16.8,
+    "height_cm": 6.839
+  },
+  {
+    "figure": "5.2",
+    "pixels": [
+      507,
+      253
+    ],
+    "width_cm": 11.5,
+    "height_cm": 5.739
+  },
+  {
+    "figure": "5.3",
+    "pixels": [
+      528,
+      258
+    ],
+    "width_cm": 11.5,
+    "height_cm": 5.619
+  },
+  {
+    "figure": "5.4",
+    "pixels": [
+      1045,
+      280
+    ],
+    "width_cm": 16.8,
+    "height_cm": 4.501
+  },
+  {
+    "figure": "5.5",
+    "pixels": [
+      877,
+      477
+    ],
+    "width_cm": 13.4,
+    "height_cm": 7.288
+  }
+]

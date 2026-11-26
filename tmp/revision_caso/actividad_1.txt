@@ -1,0 +1,89 @@
+=== PAGINA 1 ===
+Energí a y Telecomunicaciones: Renovables
+1000 XP Dimensionamiento FV: Instalación en tejado
+Alumnos
+Se tiene un panel FV y una gama de inversores con las 
+características indicadas en el datasheet adjunto. Se 
+pretende realizar una instalación solar FV que genere la 
+máxima potencia.
+Para ello se dispone de un tejado con unas dimensiones de 
+7(ancho) x 5(alto) m^2.
+Determina:
+a) El nº máximo de paneles que entran en el tejado
+b) El nº máximo y mínimo de paneles que pueden ir 
+conectados en serie en una de las entradas del inversor
+(para trabajar en el rango MPP)
+c) El diseño final del sistema
+d) Con ayuda de PVGIS (instalación en Santander) 
+determina la energía generada al año
+e) Estima, en kWh, las pérdidas por 
+inclinación/orientación suponiendo orientación Sur 
+perfecta e inclinación del tejado = 20º
+Cálculos:
+Dimensiones panel = 1593 x 790 mm  para dejar separación para 
+ventilación vamos a suponer  1.62 x 0.82 m
+A) Nº paneles que entran en el tejado:
+A.1) En formato apaisado:
+N_paneles_ancho = Ancho_tejado/Long. Modulo = 7m / 1.62m = 4 
+paneles
+N_paneles_alto = Alto_tejado/Ancho Modulo = 5m / 0.82m = 6 
+paneles
+=== PAGINA 2 ===
+Energí a y Telecomunicaciones: Renovables
+1000 XP Dimensionamiento FV: Instalación en tejado
+Total  24 paneles
+A.2) En formato vertical:
+N_paneles_ancho = Ancho_tejado/Ancho Modulo = 7m / 0.82m = 8
+paneles
+N_paneles_alto = Alto_tejado/Long. Modulo = 5m / 1.62m = 3 
+paneles
+Total  24 paneles
+B) Nº máximo y mínimo de paneles:
+Para el rango de temperaturas [-10º,70º]:
+Rango de tensiones a la salida del panel:
+VOC[-10ºC] = 44.8V + (-10ºC – 25ºC)·(-180mV/K)= 51.1V
+VOC[70ºC] = 44.8V + (70ºC – 25ºC)·(-180mV/K)= 36.7V
+VMP[-10ºC] = 36.6V + (-10ºC – 25ºC)·(-180mV/K)= 42.9V
+VMP[70ºC] = 36.6V + (70ºC – 25ºC)·(-180mV/K)= 28.5V
+Rango de tensiones de MPP para el inversor:
+¿Cuál de los dos modelos escojo?
+¿Cuál será la potencia pico aproximada del generador FV?
+24*190Wp = 4560Wp
+Parece que nos vale con el SunnyBoy 5000
+Rango VMPP = 250-480V
+=== PAGINA 3 ===
+Energí a y Telecomunicaciones: Renovables
+1000 XP Dimensionamiento FV: Instalación en tejado
+Nº Máximo paneles en serie  480V / 51.1V = 9 paneles
+Nº Mínimo paneles en serie  250 / 28.5V = 8.77  9 paneles
+C) Diseño final
+Con estos datos y con el requerimiento de trabajar en MPP parece 
+que estoy forzado a emplear cadenas de 9 paneles en serie a la 
+entrada del inversor.
+C1) Como el nº máximo de paneles es 24, podría instalar dos 
+cadenas en paralelo de 9 paneles en serie  Total = 18 paneles.
+C2) Otras opciones podrían implicar no trabajar siempre en el rango 
+de MPP e instalar 3 cadenas de 8 paneles (esta opción sería 
+probablemente más lógica, ya que se pide generar la máxima 
+potencia).
+¿Verifican ambas opciones el límite de corriente del inversor?
+La corriente del módulo  ISC = 5.5A
+Máx. corriente por cadena en el inversor = 20A
+Incluso empleando 3 cadenas cumplimos
+D) Cálculo de la generación de la instalación con PVGIS
+Estimando la potencia nominal del generador para ambos casos y 
+suponiendo ángulo de inclinación = 20º
+D1) 18*190Wp = 3420Wp  3750 kWh
+D2) 24*190Wp = 4560Wp  4990 kWh
+=== PAGINA 4 ===
+Energí a y Telecomunicaciones: Renovables
+1000 XP Dimensionamiento FV: Instalación en tejado
+E) Pérdidas por inclinación = 20º
+El ángulo óptimo de inclinación según IDAE sería:
+Latitud Santander = 43º  33º
+Pérdidas (%) = 100*[1.2·10-4
+(33 - 20)2
+] = 2%
+Expresado en kWh:
+D1) 2% de 3750 kWh = 75kWh
+D2) 2% de 4990 kWh = 99.8 kWh

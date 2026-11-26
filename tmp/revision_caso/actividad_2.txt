@@ -1,0 +1,94 @@
+=== PAGINA 1 ===
+Energı́a Solar Fotovoltaica
+3000 XP Dimensionamiento cableado FV
+Alumnos
+Una parte importante del dimensionamiento de una instalación solar FV es el 
+correcto cálculo de las secciones de los conductores para cada parte de la 
+instalación. En las páginas 116 a 120 de los apuntes tienes explicados algunos 
+criterios que pueden tenerse en cuenta en este sentido para la parte de DC, como 
+por ejemplo:
+1. Criterio térmico
+2. Criterio de caída de tensión
+3. Criterio de cortocircuito
+Vamos a ver un ejemplo de cálculo con un sencillo ejemplo. Supongamos una 
+instalación de paneles monofaciales modelo JKM405M-72H-TV de Jinko Solar
+(datasheet adjunto en Moodle). La instalación se va a realizar con varios
+inversores de 20 entradas, con 15 módulos conectados en serie a la entrada de 
+cada inversor. 
+La longitud del cableado para cada cadena se supone de 15 metros. 
+a) Calcula la sección del cableado para las cadenas según el criterio térmico, 
+suponiendo:
+a. Factor f1 = 0,9 (exposición directa al Sol)
+b. Para calcular el factor f2 suponer cables al aire (2 circuitos)
+c. Para calcular el factor f3 suponer una temperatura ambiente de 
+50ºC
+Ten en cuenta que la corriente máxima segúne ste criterio se establace tal 
+que:
+Donde IL es la corriente de línea (se suele asumir IMPP) y para el cálculo de los 
+factores de corrección en este caso puedes acudir a las tablas de la página 118 de 
+los apuntes.
+Una vez estimada la corriente máxima permisible, puedes determinar la sección 
+a emplar en la tabla de la página 119, asumiendo por ejemplo tipo de instalación 
+F (sobre bandeja de rejilla) y conductor XLPE2 de cobre.
+=== PAGINA 2 ===
+Energı́a Solar Fotovoltaica
+3000 XP Dimensionamiento cableado FV
+b) Usando ahora el criterio de la caída de tensión (páginas 118 de los apuntes, 
+tienes un ejemplo resuelto en la página 197, en ese caso simplemente se 
+verifica si la sección recomendada por el fabricante (4 mm2) cumple con el 
+criterio de caída de tensión máxima del 1,5%), verifica que usando la 
+sección calculada en el apartado anterior se cumple el criterio de que la 
+caída de tensión sea inferior al 1,5%.
+Para ello calcula primero la resistencia del conductor (usa el valor de 
+resistividad del cobre 0,022 (Ω · 𝑚𝑚𝑚𝑚2)/𝑚𝑚, posteriormente la caída de 
+tensión que se producirá en el cable y, finalmente, el % que supone esa 
+caída de tensión sobre la tensión total de la cadena.
+c) Determina la sección mínima necesaria según el criterio de intesidad de 
+cortocircuito (páginas 118-119 de los apuntes)
+d) Por último tenemos que calcular la sección del cableado que va desde cada 
+cadena a los inversores, teniendo en cuenta que las distancias no van a ser 
+iguales, tal y como se muestra en la siguiente tabla (página 198 de los 
+apuntes):
+Determina, según el criterio de caída de tensión, si la sección de 4,0 mm2
+es válida para las mayores longitudes asociadas a cada inversor.
+=== PAGINA 3 ===
+Energı́a Solar Fotovoltaica
+3000 XP Dimensionamiento cableado FV
+a) En primer lugar vamos a determinar los factores f1, f2 y f3. Por un lado 
+el enunciado ya nos da el valor de f1 (factor de corrección por 
+exposición directa al sol) de 0,9.
+Para determinar f2 y f3 tenemos que ir a la página 118 de los apuntes
+(tienes toda la información en el documento “Manual técnico y práctico 
+de cables y accesorios para Baja Tensión (Prysmian Group)” que 
+puedes encontrar en el material complementario del curso.
+De este modo, f2 = 0,8 (parte inferior de la tabla) y f3 = 0,9.
+Tomando para el valor de IL la IMPP del módulo: 10,08 A
+Imax_cn = (1,25 · 10,08 A)/(0,9 · 0,8 · 0,9) = 19,44 A
+Si ahora acudimos a la Tabla de la página 119, y tenemos en cuenta el 
+método de instalación F y el conductor tipo XLPE2 (cobre), vemos cómo 
+para 19,44 A vale con un conductor de 1,5 mm2.
+b) Para calcular la sección de conductor en base al criterio de caída de 
+tensión, recordamos las expresiones:
+Si comenzamos calculando la resistencia asociada al conductor, 
+asumiendo el diámetro calculado anteriormente:
+R=2· ((0,022 Ω·mm2)/m)·(15 m)/(1,5 mm^2 ) = 0,44 Ω
+Si ahora calculamos la caída de tensión según la primera expresión:
+∆U=10,08 A · 0,44 Ω = 4,43 V
+=== PAGINA 4 ===
+Energı́a Solar Fotovoltaica
+3000 XP Dimensionamiento cableado FV
+Ahora tan sólo quedaría calcular qué caída de tensión sobre la tensión de 
+línea supone esos 1,04 V, así que:
+∆U (%) = (4,43 V)/(40,19 V · 15 módulos)·100 = 0,73 %
+Por lo que vemos que se cumple ampliamente el criterio de caída de 
+tensión inferior al 1,5%, lo que indica que podría usarse incluso una 
+sección de 1,5 mm2, que es incluso inferior a los 3,3 mm2 recomendados 
+por el fabricante.
+b) Tal y como se explica en la página 118/119, la sección según este criterio 
+se calcula tal que:
+S = Isc · sqrt(t)/k  S = 10,08 A · sqrt (60) / 143 = 0,55 mm2
+d) Ahora tenemos que verificar que el criterio de tensión se cumple para 
+las diferentes cadenas del inversor de la instalación, asumiendo en este 
+caso una sección de 4 mm2 y teniendo en cuenta que la caída de tensión 
+será mayor para las cadenas con mayores distancias. Haciendo los 
+cálculos:

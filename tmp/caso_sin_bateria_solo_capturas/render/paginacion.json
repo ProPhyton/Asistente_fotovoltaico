@@ -1,0 +1,55 @@
+{
+  "paginas": 9,
+  "marcas": [
+    {
+      "titulo": "5.1 Definición del caso de estudio",
+      "pagina": 1
+    },
+    {
+      "titulo": "Figura 5.1. Localización y dimensiones de la cubierta introducidas en la aplicación.",
+      "pagina": 1
+    },
+    {
+      "titulo": "5.2 Introducción y tratamiento",
+      "pagina": 2
+    },
+    {
+      "titulo": "5.3 Selección de módulos y dimensionamiento",
+      "pagina": 3
+    },
+    {
+      "titulo": "Figura 5.2. Resultado de la consulta de referencia de PVGIS para 4 kWp: 4.878 kWh/año. La configuración final de 2,50 kWp se obtiene mediante el escalado explicado en el texto.",
+      "pagina": 4
+    },
+    {
+      "titulo": "5.4 Selección de inversor y comprobaciones eléctricas",
+      "pagina": 4
+    },
+    {
+      "titulo": "5.5 Análisis térmico",
+      "pagina": 5
+    },
+    {
+      "titulo": "5.6 Análisis de baterías",
+      "pagina": 6
+    },
+    {
+      "titulo": "5.7 Balance económico",
+      "pagina": 7
+    },
+    {
+      "titulo": "5.8 Presentación de resultados",
+      "pagina": 8
+    }
+  ],
+  "imagenes": [
+    {
+      "descripcion": "Localización y dimensiones de la cubierta introducidas en la aplicación.",
+      "pagina": 1
+    },
+    {
+      "descripcion": "Resultado de la consulta de referencia de PVGIS para 4 kWp: 4.878 kWh/año. La configuración final de 2,50 kWp se obtiene mediante el escalado explicado en el texto.",
+      "pagina": 4
+    }
+  ]
+}

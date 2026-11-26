@@ -1,0 +1,41 @@
+{
+  "paginas": 8,
+  "apartados": [
+    {
+      "titulo": "5.1 Definición del caso de estudio",
+      "pagina": 1
+    },
+    {
+      "titulo": "5.2 Instalación sin batería",
+      "pagina": 1
+    },
+    {
+      "titulo": "5.3 Introducción y tratamiento",
+      "pagina": 2
+    },
+    {
+      "titulo": "5.4 Selección de módulos y dimensionamiento",
+      "pagina": 3
+    },
+    {
+      "titulo": "5.5 Selección de inversor y comprobaciones eléctricas",
+      "pagina": 4
+    },
+    {
+      "titulo": "5.6 Análisis térmico",
+      "pagina": 5
+    },
+    {
+      "titulo": "5.7 Análisis de baterías",
+      "pagina": 6
+    },
+    {
+      "titulo": "5.8 Balance económico",
+      "pagina": 7
+    },
+    {
+      "titulo": "5.9 Presentación de resultados",
+      "pagina": 8
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 1600 880">
+  <title>Radiación solar y conversión fotovoltaica</title>
+  <desc>La radiación aporta energía al módulo fotovoltaico, que produce electricidad en corriente continua. Ejemplo de un módulo de dos metros cuadrados y eficiencia constante del veinte por ciento: mil vatios por metro cuadrado producen cuatrocientos vatios; cinco kilovatios hora por metro cuadrado al día producen dos kilovatios hora de electricidad al día. No se incluyen pérdidas adicionales del sistema.</desc>
+  <defs>
+    <marker id="solar-arrow" markerUnits="userSpaceOnUse" markerWidth="32" markerHeight="32" viewBox="0 0 14 14" refX="11" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12" fill="none" stroke="#d98b16" stroke-width="2"/></marker>
+    <marker id="electric-arrow" markerUnits="userSpaceOnUse" markerWidth="32" markerHeight="32" viewBox="0 0 14 14" refX="11" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12" fill="none" stroke="#225c84" stroke-width="2"/></marker>
+    <pattern id="cells" width="70" height="49" patternUnits="userSpaceOnUse" patternTransform="translate(618 182)"><rect x="2" y="2" width="65" height="44" rx="3" fill="#32688e"/><path d="M34,3 V45 M3,23 H66" stroke="#adc4d5" stroke-width="1"/></pattern>
+    <style>text{font-family:Arial,Helvetica,sans-serif;fill:#203746}.center{text-anchor:middle}.muted{fill:#4e6573}.heading{font-weight:700;font-size:34px}.formula{font-size:36px}.result{font-size:48px;font-weight:700;fill:#225c84}</style>
+  </defs>
+  <rect width="1600" height="880" fill="white"/>
+  <text class="center" x="800" y="65" font-size="43" font-weight="700">Radiación solar y conversión fotovoltaica</text>
+
+  <g stroke="#d98b16" stroke-width="8" stroke-linecap="round">
+    <circle cx="170" cy="260" r="54" fill="#f8c85f" stroke-width="3"/>
+    <path d="M170 172 V146 M170 348 V374 M82 260 H56 M258 260 H284 M108 198 L88 178 M232 322 L252 342 M108 322 L88 342 M232 198 L252 178"/>
+  </g>
+  <text class="center heading" x="170" y="433">Radiación solar</text>
+  <path d="M325 260 H555" stroke="#d98b16" stroke-width="5" marker-end="url(#solar-arrow)"/>
+  <text class="center muted" x="438" y="220" font-size="31">Fotones</text>
+
+  <rect x="601" y="167" width="384" height="225" rx="8" fill="#e1e9ef" stroke="#536d7f" stroke-width="5"/>
+  <rect x="618" y="182" width="350" height="196" fill="url(#cells)"/>
+  <text class="center heading" x="793" y="444">Módulo fotovoltaico</text>
+  <text class="center muted" x="793" y="486" font-size="30">Área: 2 m² · Eficiencia: 20 %</text>
+
+  <path d="M1034 260 H1240" stroke="#225c84" stroke-width="5" marker-end="url(#electric-arrow)"/>
+  <text class="center muted" x="1133" y="207" font-size="29">Efecto</text>
+  <text class="center muted" x="1133" y="241" font-size="29">fotovoltaico</text>
+  <path d="M1402 166 L1327 278 H1387 L1355 372 L1450 249 H1395 Z" fill="#225c84"/>
+  <text class="center heading" x="1386" y="434">Electricidad</text>
+  <text class="center muted" x="1386" y="475" font-size="28">en corriente continua</text>
+
+  <rect x="60" y="550" width="715" height="239" rx="12" fill="#f4f7f9" stroke="#cedbe3" stroke-width="2"/>
+  <text class="center heading" x="418" y="602">En un instante: potencia</text>
+  <text class="center formula" x="418" y="666">1.000 W/m² × 2 m² × 0,20</text>
+  <text class="center result" x="418" y="740">= 400 W</text>
+
+  <rect x="825" y="550" width="715" height="239" rx="12" fill="#f4f7f9" stroke="#cedbe3" stroke-width="2"/>
+  <text class="center heading" x="1183" y="602">Durante un día: energía</text>
+  <text class="center formula" x="1183" y="666">5 kWh/m² × 2 m² × 0,20</text>
+  <text class="center result" x="1183" y="740">= 2 kWh</text>
+
+  <text class="center muted" x="800" y="846" font-size="25">Ejemplo idealizado: eficiencia constante y sin pérdidas adicionales del sistema.</text>
+</svg>

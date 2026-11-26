@@ -1,0 +1,79 @@
+{
+  "paginas": 10,
+  "marcas": [
+    {
+      "titulo": "5.1 Definición del caso de estudio",
+      "pagina": 1
+    },
+    {
+      "titulo": "Figura 5.1. Localización y dimensiones de la cubierta introducidas en la aplicación.",
+      "pagina": 1
+    },
+    {
+      "titulo": "Figura 5.2. Configuración de referencia de la estimación solar: 4 kWp, pérdidas del 14 %, inclinación de 33,47° y azimut de 0°.",
+      "pagina": 2
+    },
+    {
+      "titulo": "5.2 Introducción y tratamiento",
+      "pagina": 2
+    },
+    {
+      "titulo": "Figura 5.3. Introducción manual del consumo eléctrico anual de la vivienda: 2.650 kWh/año.",
+      "pagina": 2
+    },
+    {
+      "titulo": "Figura 5.4. Datos del hogar: tres ocupantes, sin aire acondicionado y radiadores eléctricos de uso ocasional. Los 2.160 kWh/año de climatización corresponden a la estimación previa a su ajuste al consumo anual introducido.",
+      "pagina": 3
+    },
+    {
+      "titulo": "5.3 Selección de módulos y dimensionamiento",
+      "pagina": 4
+    },
+    {
+      "titulo": "Figura 5.5. Resultado de la consulta de referencia de PVGIS para 4 kWp: 4.878 kWh/año. La configuración final de 2,50 kWp se obtiene mediante el escalado explicado en el texto.",
+      "pagina": 5
+    },
+    {
+      "titulo": "5.4 Selección de inversor y comprobaciones eléctricas",
+      "pagina": 5
+    },
+    {
+      "titulo": "5.5 Análisis térmico",
+      "pagina": 6
+    },
+    {
+      "titulo": "5.6 Análisis de baterías",
+      "pagina": 7
+    },
+    {
+      "titulo": "5.7 Balance económico",
+      "pagina": 8
+    },
+    {
+      "titulo": "5.8 Presentación de resultados",
+      "pagina": 9
+    }
+  ],
+  "imagenes": [
+    {
+      "descripcion": "Localización y dimensiones de la cubierta introducidas en la aplicación.",
+      "pagina": 1
+    },
+    {
+      "descripcion": "Panel Estimación solar con la potencia de referencia y los parámetros usados en la consulta PVGIS.",
+      "pagina": 2
+    },
+    {
+      "descripcion": "Panel Consumo eléctrico en modo Manual con el valor anual de 2650 kWh guardado.",
+      "pagina": 2
+    },
+    {
+      "descripcion": "Panel Datos del hogar con tres personas, aire acondicionado desactivado, radiadores ocasionales y estimación inicial de climatización de 2160 kWh al año.",
+      "pagina": 3
+    },
+    {
+      "descripcion": "Resultado de la consulta de referencia de PVGIS para 4 kWp: 4.878 kWh/año. La configuración final de 2,50 kWp se obtiene mediante el escalado explicado en el texto.",
+      "pagina": 5
+    }
+  ]
+}

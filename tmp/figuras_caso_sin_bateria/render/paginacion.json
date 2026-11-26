@@ -1,0 +1,115 @@
+{
+  "paginas": 13,
+  "marcas": [
+    {
+      "titulo": "5.1 Definición del caso de estudio",
+      "pagina": 1
+    },
+    {
+      "titulo": "Figura 5.1. Localización y dimensiones de la cubierta introducidas en la aplicación.",
+      "pagina": 1
+    },
+    {
+      "titulo": "5.2 Instalación sin batería",
+      "pagina": 2
+    },
+    {
+      "titulo": "5.3 Introducción y tratamiento",
+      "pagina": 2
+    },
+    {
+      "titulo": "Figura 5.2. Perfiles medios anuales de generación y consumo por hora del día. El balance se calcula con cada intervalo original, no con el mínimo entre las curvas medias.",
+      "pagina": 3
+    },
+    {
+      "titulo": "5.4 Selección de módulos y dimensionamiento",
+      "pagina": 3
+    },
+    {
+      "titulo": "Figura 5.3. Comparación del encaje horizontal y vertical. Los cinco módulos resaltados ilustran la cantidad seleccionada; no constituyen un plano de montaje definitivo.",
+      "pagina": 4
+    },
+    {
+      "titulo": "Figura 5.4. Resultado de la consulta de referencia de PVGIS para 4 kWp: 4.878 kWh/año. La configuración final de 2,50 kWp se obtiene mediante el escalado explicado en el texto.",
+      "pagina": 5
+    },
+    {
+      "titulo": "5.5 Selección de inversor y comprobaciones eléctricas",
+      "pagina": 5
+    },
+    {
+      "titulo": "Figura 5.5. Cadena de cinco módulos conectada a un MPPT del inversor. Se representa el funcionamiento general; se omiten las protecciones y el dimensionamiento de los conductores.",
+      "pagina": 7
+    },
+    {
+      "titulo": "5.6 Análisis térmico",
+      "pagina": 7
+    },
+    {
+      "titulo": "Figura 5.6. Variación calculada de las tensiones y de la potencia del módulo entre −10 y 70 °C. Vmp utiliza la aproximación del programa; la curva de potencia mantiene la irradiancia de ensayo.",
+      "pagina": 8
+    },
+    {
+      "titulo": "5.7 Análisis de baterías",
+      "pagina": 9
+    },
+    {
+      "titulo": "Figura 5.7. Balance anual sin batería: reparto de la generación entre autoconsumo directo y excedentes, y reparto de la demanda entre generación propia y compras a la red.",
+      "pagina": 9
+    },
+    {
+      "titulo": "5.8 Balance económico",
+      "pagina": 10
+    },
+    {
+      "titulo": "Figura 5.8. Comparación del coste variable anual de energía y evolución del ahorro acumulado bajo la hipótesis de ahorro constante. El cruce con la inversión se alcanza a los 11,99 años.",
+      "pagina": 11
+    },
+    {
+      "titulo": "5.9 Presentación de resultados",
+      "pagina": 12
+    },
+    {
+      "titulo": "Figura 5.9. Producción fotovoltaica y consumo estimados por meses para el caso sin batería. La comparación de totales mensuales no determina por sí sola el autoconsumo horario.",
+      "pagina": 13
+    }
+  ],
+  "imagenes": [
+    {
+      "descripcion": "Localización y dimensiones de la cubierta introducidas en la aplicación.",
+      "pagina": 1
+    },
+    {
+      "descripcion": "Perfiles medios anuales de generación y consumo por hora del día. El balance se calcula con cada intervalo original, no con el mínimo entre las curvas medias.",
+      "pagina": 3
+    },
+    {
+      "descripcion": "Comparación del encaje horizontal y vertical. Los cinco módulos resaltados ilustran la cantidad seleccionada; no constituyen un plano de montaje definitivo.",
+      "pagina": 4
+    },
+    {
+      "descripcion": "Resultado de la consulta de referencia de PVGIS para 4 kWp: 4.878 kWh/año. La configuración final de 2,50 kWp se obtiene mediante el escalado explicado en el texto.",
+      "pagina": 5
+    },
+    {
+      "descripcion": "Cadena de cinco módulos conectada a un MPPT del inversor. Se representa el funcionamiento general; se omiten las protecciones y el dimensionamiento de los conductores.",
+      "pagina": 7
+    },
+    {
+      "descripcion": "Variación calculada de las tensiones y de la potencia del módulo entre −10 y 70 °C. Vmp utiliza la aproximación del programa; la curva de potencia mantiene la irradiancia de ensayo.",
+      "pagina": 8
+    },
+    {
+      "descripcion": "Balance anual sin batería: reparto de la generación entre autoconsumo directo y excedentes, y reparto de la demanda entre generación propia y compras a la red.",
+      "pagina": 9
+    },
+    {
+      "descripcion": "Comparación del coste variable anual de energía y evolución del ahorro acumulado bajo la hipótesis de ahorro constante. El cruce con la inversión se alcanza a los 11,99 años.",
+      "pagina": 11
+    },
+    {
+      "descripcion": "Producción fotovoltaica y consumo estimados por meses para el caso sin batería. La comparación de totales mensuales no determina por sí sola el autoconsumo horario.",
+      "pagina": 13
+    }
+  ]
+}

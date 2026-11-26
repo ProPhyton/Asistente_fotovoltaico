@@ -1,0 +1,29 @@
+{
+  "paginas": 4,
+  "marcas": [
+    {
+      "titulo": "4 1 Estructura y recorrido de los datos",
+      "pagina": 1
+    },
+    {
+      "titulo": "4 2 Datos de consumo y producción solar",
+      "pagina": 1
+    },
+    {
+      "titulo": "4 3 Dimensionamiento de módulos e inversor",
+      "pagina": 2
+    },
+    {
+      "titulo": "4 4 Balance horario con y sin batería",
+      "pagina": 3
+    },
+    {
+      "titulo": "4 5 Comparación económica",
+      "pagina": 4
+    },
+    {
+      "titulo": "4 6 Coherencia y limitaciones",
+      "pagina": 4
+    }
+  ]
+}

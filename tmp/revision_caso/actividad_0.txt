@@ -1,0 +1,25 @@
+=== PAGINA 1 ===
+Energí a y Telecomunicaciones: Renovables
+1000 XP Dimensionamiento FV: Instalación en tejado
+Alumnos
+Se tiene un panel FV y una gama de inversores con las 
+características indicadas en el datasheet adjunto. Se 
+pretende realizar una instalación solar FV que genere la 
+máxima potencia.
+Para ello se dispone de un tejado con unas dimensiones de 
+7(ancho) x 5(alto) m^2.
+Determina:
+a) El nº máximo de paneles que entran en el tejado
+b) El nº máximo y mínimo de paneles que pueden ir 
+conectados en serie en una de las entradas del inversor
+(para trabajar en el rango MPP)
+c) El diseño final del sistema
+d) Con ayuda de PVGIS (instalación en Santander) 
+determina la energía generada al año
+e) Estima, en kWh, las pérdidas por 
+inclinación/orientación suponiendo orientación Sur 
+perfecta e inclinación del tejado = 20º
+Cálculos:
+=== PAGINA 2 ===
+Energí a y Telecomunicaciones: Renovables
+1000 XP Dimensionamiento FV: Instalación en tejado

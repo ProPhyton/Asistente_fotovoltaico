@@ -1,0 +1,109 @@
+{
+  "paginas": 8,
+  "marcas": [
+    {
+      "titulo": "4 1 Organización del código y secuencia de cálculo",
+      "pagina": 1
+    },
+    {
+      "titulo": "4 2 Preparación del consumo eléctrico",
+      "pagina": 2
+    },
+    {
+      "titulo": "4 2 1 Datos medidos y consumo anual conocido",
+      "pagina": 2
+    },
+    {
+      "titulo": "4 2 2 Perfiles estimados y datos del hogar",
+      "pagina": 2
+    },
+    {
+      "titulo": "4 3 Ubicación y estimación de la producción solar",
+      "pagina": 3
+    },
+    {
+      "titulo": "4 3 1 Entradas de la instalación",
+      "pagina": 3
+    },
+    {
+      "titulo": "4 3 2 Producción anual y serie horaria",
+      "pagina": 3
+    },
+    {
+      "titulo": "4 3 3 Coherencia con la potencia confirmada",
+      "pagina": 3
+    },
+    {
+      "titulo": "4 4 Dimensionamiento físico y eléctrico",
+      "pagina": 4
+    },
+    {
+      "titulo": "4 4 1 Número de módulos y alternativas de potencia",
+      "pagina": 4
+    },
+    {
+      "titulo": "4 4 2 Cadenas e inversor",
+      "pagina": 4
+    },
+    {
+      "titulo": "4 4 3 Influencia de la temperatura",
+      "pagina": 4
+    },
+    {
+      "titulo": "4 5 Balance energético sin batería",
+      "pagina": 5
+    },
+    {
+      "titulo": "4 5 1 Indicadores de aprovechamiento",
+      "pagina": 5
+    },
+    {
+      "titulo": "4 6 Simulación de los casos con batería",
+      "pagina": 6
+    },
+    {
+      "titulo": "4 6 1 Equipos compatibles y elección del usuario",
+      "pagina": 6
+    },
+    {
+      "titulo": "4 6 2 Carga y descarga horarias",
+      "pagina": 6
+    },
+    {
+      "titulo": "4 6 3 Interpretación y comprobación de los flujos",
+      "pagina": 6
+    },
+    {
+      "titulo": "4 7 Presupuesto y comparación económica",
+      "pagina": 7
+    },
+    {
+      "titulo": "4 7 1 Valoración de compras y excedentes",
+      "pagina": 7
+    },
+    {
+      "titulo": "4 7 2 Ahorro de la instalación y ahorro adicional de la batería",
+      "pagina": 7
+    },
+    {
+      "titulo": "4 7 3 Inversión y retorno simple",
+      "pagina": 7
+    },
+    {
+      "titulo": "4 8 Gestión de resultados y alcance del modelo",
+      "pagina": 8
+    },
+    {
+      "titulo": "4 8 1 Guardado y coherencia de los datos",
+      "pagina": 8
+    },
+    {
+      "titulo": "4 8 2 Comprobaciones de coherencia",
+      "pagina": 8
+    },
+    {
+      "titulo": "4 8 3 Hipótesis y límites de interpretación",
+      "pagina": 8
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "paginas": 7,
+  "apartados": [
+    {
+      "titulo": "5.3 Introducción y tratamiento de los datos de consumo",
+      "pagina": 1
+    },
+    {
+      "titulo": "5.4 Selección de módulos y dimensionamiento",
+      "pagina": 2
+    },
+    {
+      "titulo": "5.5 Selección de inversor y comprobaciones eléctricas",
+      "pagina": 3
+    },
+    {
+      "titulo": "5.6 Análisis térmico",
+      "pagina": 4
+    },
+    {
+      "titulo": "5.7 Análisis de baterías",
+      "pagina": 5
+    },
+    {
+      "titulo": "5.8 Balance económico",
+      "pagina": 6
+    },
+    {
+      "titulo": "5.9 Presentación de resultados",
+      "pagina": 7
+    }
+  ],
+  "pdf": "C:\\Users\\gkbm2\\Desktop\\transladodeinfo\\erasmus\\TFG\\TFG_trabajo\\tmp\\informe_sin_bateria_7p\\render\\Caso_sin_bateria.pdf"
+}

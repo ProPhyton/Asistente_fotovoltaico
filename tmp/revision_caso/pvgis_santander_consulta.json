@@ -1,0 +1,19 @@
+{
+  "url": "https://photovoltaic-geographic-information-system.ec.europa.eu/api/v6/power/broadband?latitude=43.46703407143816&longitude=-3.798927427330295&surface_tilt=33.47&surface_orientation=180.0&frequency=Hourly&timezone=UTC&irradiance_source=SARAH-3&photovoltaic_module=cSi%3AFree+standing&system_efficiency=0.86&power_model=Huld+2011&peak-power=2.5&start_time=2025-01-01+00%3A00%3A00&end_time=2025-12-31+23%3A00%3A00",
+  "anio": 2025,
+  "parametros": {
+    "latitude": 43.46703407143816,
+    "longitude": -3.798927427330295,
+    "surface_tilt": 33.47,
+    "surface_orientation": 180.0,
+    "frequency": "Hourly",
+    "timezone": "UTC",
+    "irradiance_source": "SARAH-3",
+    "photovoltaic_module": "cSi:Free standing",
+    "system_efficiency": 0.86,
+    "power_model": "Huld 2011",
+    "peak-power": 2.5,
+    "start_time": "2025-01-01 00:00:00",
+    "end_time": "2025-12-31 23:00:00"
+  }
+}
