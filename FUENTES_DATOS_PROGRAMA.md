@@ -15,7 +15,6 @@ No hay un servidor SQL: la aplicación usa catálogos Python, referencias JSON/C
 | Octopus | Valores fijados en datos/tarifas.py, fecha de referencia 27/10/2026. La web devolvió 403 en esta revisión: no se certifica vigencia a 02/11/2026. No se han cambiado los importes sin evidencia. |
 | Precios de equipos y auxiliares | core/precios_mercado.py; mezcla referencias concretas e hipótesis. Consultar REVISION_PRECIOS_Y_BATERIAS.md. No son precios en tiempo real. |
 | Nominatim/OpenStreetMap | Geocodificación y mapa, no base de consumo. |
-| PVGIS demo Madrid | datos/cache/pvgis_demo_madrid_10kwp.json: solo demostración/pruebas, no respaldo automático para otra ubicación. |
 
 ## Qué se comprobó
 
@@ -35,7 +34,7 @@ Detalles y fuentes adicionales revisadas en `datos/REFERENCIA_PERFILES_BARCELONA
 
 Retirados 28 archivos sin uso operativo: implementación y datos históricos de GoiEner, script y documentación asociados, vistas previas, extracciones temporales y fuente raster del icono. Copia recuperable: mantenimiento/retirados_2026-11-02.zip, no incluida en el ejecutable.
 
-Se actualizaron las pruebas existentes para comprobar Barcelona, se retiró GoiEner de los recursos del EXE y se eliminó del spec una referencia a un archivo de versión temporal del equipo. Se preservan CSV/resumen de Barcelona y su script para la trazabilidad del TFG, la caché REE, iconos finales, catálogos, demo y pruebas. La ranura y los documentos personales no se modifican.
+Se actualizaron las pruebas existentes para comprobar Barcelona, se retiró GoiEner de los recursos del EXE y se eliminó del spec una referencia a un archivo de versión temporal del equipo. Se preservan CSV/resumen de Barcelona y su script para la trazabilidad del TFG, la caché REE, iconos finales, catálogos y pruebas. También se retiraron los archivos del ejemplo ficticio de batería en Madrid. La ranura y los documentos personales no se modifican.
 
 ## Referencias
 
